@@ -1,5 +1,5 @@
 ---
-title: 
+title:
 author: Lex Feathers
 draft: true
 comments: true
