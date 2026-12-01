@@ -3,7 +3,13 @@ layout: /layout.vto
 ---
 <div data-pagefind-ignore>
 	<a href="/pages/directory" alt="Back to directory" class="button"><- directory</a>
-	<h1>{{ title }}</h1>
+	<h1>
+    	{{ if title}}
+           	{{ title }}
+    	{{ else }}
+    	    No title
+    	{{ /if }}
+	</h1>
     {{ if subheading }}
         <p class="faded subtitle">
             {{ subheading }}
@@ -14,7 +20,7 @@ layout: /layout.vto
 
 	{{ if author }}
 		<h3 class="faded author">
-            <div aria-hidden="true" class="icon icon-letter"></div> 
+            <div aria-hidden="true" class="icon icon-letter"></div>
             {{ author }}
             <span class="faded date">&nbsp;- {{ published |> date('HUMAN_DATE') }}</span>
 		</h3>
@@ -37,10 +43,10 @@ layout: /layout.vto
 
 	{{ if image }}
 		<figure class="hero-img" transform-images="" data-type="image">
-			<img 
-                src="{{ image }}" 
+			<img
+                src="{{ image }}"
                 title="{{ if image_alt }}{{ image_alt }}{{ else }}{{ image_caption }}{{ /if }}"
-                alt="{{ if image_alt }}{{ image_alt }}{{ else }}{{ image_caption }}{{ /if }}" 
+                alt="{{ if image_alt }}{{ image_alt }}{{ else }}{{ image_caption }}{{ /if }}"
                 loading="lazy"
 			>
 		{{ if image_caption }}
@@ -70,7 +76,7 @@ layout: /layout.vto
 			<h3>Lately:</h3>
 			<ul class="lately">
 				{{ for item of lately }}
-					<li>{{item |> md}}</li>		
+					<li>{{item |> md}}</li>
 				{{ /for }}
 			</ul>
 		</div>

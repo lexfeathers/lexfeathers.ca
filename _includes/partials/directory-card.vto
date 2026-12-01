@@ -21,7 +21,11 @@
     </a>
     <a class="directory-card__link" href="{{ post.url }}">
       <span class="card-title">
-        {{ post.title }}
+        {{ if post.title }}
+            {{ post.title }}
+        {{ else }}
+            No title
+        {{ /if }}
       </span><br>
       <span class="faded date">
         <div aria-hidden="true" class="icon icon-letter"></div>
