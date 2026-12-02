@@ -38,35 +38,35 @@
 	"metas": {
 		"site": "Lex Feathers",
 		"title": "=title",
-		"lang": "en",
-		"color": "#141414",
-		"author": "Lex Feathers",
-		"fediverse": "@lexfeathers@tenforward.social",
-		"icon": "/assets/favicon.ico",
-		"image": "=image",
+		"twitter:title": "=title",
 		"description": "=description || =excerpt",
-		"twitter:card": "=image",
-		"twitter:title": "=site_title =title",
-		"twitter:description": "=excerpt",
-		"twitter:label2": "by",
+		"twitter:description": "=description || =excerpt",
+		"image": "=image",
+		"author": "Lex Feathers",
 		"twitter:data1": "=author",
+		"lang": "en_US",
+		"color": "#141414",
+		"fediverse": "@lexfeathers@tenforward.social",
+		"icon": "/assets/images/Lex Feathers Logo_ff993a_small.png",
 		"keywords": [
 			"music",
 			"lex feathers",
 			"game audio",
 			"electronic music",
 			"waxlimbs",
-			"void femmes"
-		]
+			"void femmes",
+			"sound designer"
+		],
+		"generator": true
 	},
 	"social_links": [
 		{
-			"title": "Bsky",
-			"url": "https://bsky.app/profile/lexfeathers.ca"
-		},
-		{
 			"title": "Mastodon",
 			"url": "https://tenforward.social/@lexfeathers"
+		},
+		{
+			"title": "Bsky",
+			"url": "https://bsky.app/profile/lexfeathers.ca"
 		}
 	],
 	"music_links": [
