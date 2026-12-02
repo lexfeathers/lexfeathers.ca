@@ -20,6 +20,7 @@
     "@lumeland/plugin-icons": "^1.0.0",
     "@lumeland/plugin-inline": "^1.0.0",
     "@lumeland/plugin-metas": "^1.0.0",
+    "@lumeland/plugin-og-images": "^1.0.0",
     "@lumeland/plugin-pagefind": "^1.0.0",
     "@lumeland/plugin-postcss": "^1.0.0",
     "@lumeland/plugin-sitemap": "^1.0.0",
