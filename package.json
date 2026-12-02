@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@lumeland/cms": "^1.0.3",
-    "@lumeland/lume": "^4.0.2",
+    "@lumeland/lume": "^4.0.3",
     "@lumeland/plugin-cms": "^1.0.1",
     "@lumeland/plugin-code-highlight": "^1.0.0",
     "@lumeland/plugin-date": "^1.0.0",
