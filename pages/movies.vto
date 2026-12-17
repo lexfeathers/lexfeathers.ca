@@ -36,13 +36,13 @@ draft: false
 			</div>
 			<div class="content">
 				<div class="movie-metadata">
-					<div class="subtitle text-small">
-						<i>
-							Logged: {{
-								movie.date_watched
-								|> date("dd/MM/yyyy")
-							}}
-						</i>
+					<div class="subtitle faded text-small">
+						Logged:
+						<time
+							datetime='{{ movie.date_watched |> date("dd/MM/yyyy") }}'
+						>
+							{{ movie.date_watched |> date("HUMAN_DATE") }}
+						</time>
 					</div>
 					{{ if movie.rating }}
 						<div
@@ -95,7 +95,7 @@ draft: false
 
 		div.content {
 			padding: 1rem;
-			background-color: var(--color-dark-background);
+			/* background-color: var(--color-dark-background); */
 			border-radius: 0 0 var(--radius) var(--radius);
 		}
 
@@ -105,10 +105,19 @@ draft: false
 			align-items: center;
 			justify-content: space-between;
 
+			@media (width < 749px) {
+				flex-direction: column;
+				align-items: baseline;
+			}
+
 			.stars {
 				display: flex;
 				flex-wrap: nowrap;
 				justify-self: flex-end;
+
+				@media (width < 749px) {
+					margin-top: 1rem;
+				}
 
 				.icon-star {
 					width: 1rem;
