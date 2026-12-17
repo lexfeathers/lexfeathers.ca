@@ -29,6 +29,12 @@ layout: /layout.vto
 </div>
 
 <article class="post" transform-images="webp gif 1000@2">
+	{{ if invisible_instructions }}
+		<p class="visually-hidden" aria-hidden="true">
+			{{ invisible_instructions }}
+		</p>
+	{{ /if }}
+
 	{{ if content_warnings?.length >= 1 }}
 		<details class="content-warnings" open="">
             <summary>Content warning{{ if content_warnings?.length >= 2 }}s{{/if}}</summary>
@@ -57,12 +63,6 @@ layout: /layout.vto
 	{{ /if }}
 
 	{{ content |> safe }}
-
-	{{ if invisible_instructions }}
-		<p class="visually-hidden" aria-hidden="true">
-			{{ invisible_instructions }}
-		</p>
-	{{ /if }}
 
 	<hr class="faded" style="margin: 2rem 0;">
 
