@@ -261,9 +261,9 @@
 }
 /* End global components */
 
-/* 
-  Tooltips: should be <details> elements, 
-  intended to explain a site feature 
+/*
+  Tooltips: should be <details> elements,
+  intended to explain a site feature
 */
 .tooltip {
 	font-size: calc(var(--text-small) - 2pt);
@@ -946,6 +946,16 @@ a {
 	mask: var(--icon-person);
 }
 
+.icon-star {
+	background-color: var(--color-tertiary);
+	mask: var(--icon-star);
+}
+
+.icon-heart {
+	background-color: var(--color-tertiary);
+	mask: var(--icon-heart);
+}
+
 /* End icons */
 
 .excerpt {
@@ -1274,7 +1284,7 @@ figure {
 	}
 }
 
-/* For floating images in a body of text, magazine-style. 
+/* For floating images in a body of text, magazine-style.
    Generally, we want to apply this to a <figure> element. */
 .right {
 	float: right;
@@ -1352,7 +1362,7 @@ header {
 	}
 
 	nav {
-		/* Do not display the header nav on desktop 
+		/* Do not display the header nav on desktop
 		because we have the menu in the sidebar */
 		display: none;
 	}

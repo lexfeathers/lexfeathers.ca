@@ -1,0 +1,115 @@
+---
+title: movies
+description: Films I've watched and how I feel about them
+draft: false
+---
+
+<p>{{ description }}.</p>
+
+<div class="grid-movies">
+	{{
+		for movie of search.pages(
+		  "type=movie",
+		  "date_watched=desc release_year=desc",
+		)
+	}}
+		<div class="card-movie">
+			<div class="title">
+				<h3>
+					{{ movie.title }}
+				</h3>
+				<div class="loved-year">
+					{{ if movie.loved === true }}
+						<div class="icon icon-heart" title="I love this movie">
+						</div>
+					{{ /if }}
+					<span class="faded text-medium">{{
+						movie.release_year
+					}}</span>
+				</div>
+			</div>
+			<div class="content">
+				<div class="movie-metadata">
+					<div class="subtitle text-small">
+						<i>
+							Logged: {{
+								movie.date_watched
+								|> date("dd/MM/yyyy")
+							}}
+						</i>
+					</div>
+					{{ if movie.rating }}
+						<div
+							class="stars"
+							title="Rated {{ movie.rating }} out of 5 stars"
+						>
+							{{ for star of movie.rating }}
+								<div class="icon icon-star"></div>
+							{{ /for }}
+						</div>
+					{{ /if }}
+				</div>
+				{{ if movie.content }}
+					<div class="movie-review">
+						{{ movie.content |> md }}
+					</div>
+				{{ /if }}
+			</div>
+		</div>
+	{{ /for }}
+</div>
+
+<style>
+.grid-movies {
+	.card-movie {
+		border: 1px solid var(--color-primary-faded);
+		border-radius: var(--radius);
+		box-shadow: var(--shadow);
+		margin: 2rem 0;
+
+		.title {
+			display: flex;
+			justify-content: space-between;
+			align-items: baseline;
+			padding: 1rem;
+			background-color: var(--color-lighter-background);
+			margin: 0;
+			border-radius: var(--radius) var(--radius) 0 0;
+
+			h3 {
+				display: inline-block;
+				margin: 0 1rem 0 0;
+			}
+
+			.loved-year {
+				display: flex;
+				align-items: center;
+			}
+		}
+
+		div.content {
+			padding: 1rem;
+			background-color: var(--color-dark-background);
+			border-radius: 0 0 var(--radius) var(--radius);
+		}
+
+		.movie-metadata {
+			display: flex;
+			flex-direction: row;
+			align-items: center;
+			justify-content: space-between;
+
+			.stars {
+				display: flex;
+				flex-wrap: nowrap;
+				justify-self: flex-end;
+
+				.icon-star {
+					width: 1rem;
+					height: 1rem;
+				}
+			}
+		}
+	}
+}
+</style>
