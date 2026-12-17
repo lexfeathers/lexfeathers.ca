@@ -23,6 +23,11 @@ draft: false
 			<div class="title">
 				<h3>
 					{{ movie.title }}
+					{{ if movie.director }}
+						<p class="movie-director subtitle faded text-small">
+							<i>{{ movie.director }}</i>
+						</p>
+					{{ /if }}
 				</h3>
 				<div class="loved-year">
 					{{ if movie.loved === true }}
@@ -85,6 +90,10 @@ draft: false
 			h3 {
 				display: inline-block;
 				margin: 0 1rem 0 0;
+			}
+
+			.movie-director {
+				margin: 0;
 			}
 
 			.loved-year {

@@ -1,6 +1,7 @@
 ---
 date_watched: 2025-12-10
 title: Angel's Egg
+director: Mamoru Oshii
 release_year: 1985
 rating: 4
 ---

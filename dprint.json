@@ -1,7 +1,9 @@
 {
 	"typescript": {},
 	"json": {},
-	"markdown": {},
+	"markdown": {
+		"codeBlock.preserveBlankLines": true
+	},
 	"malva": {
 		"useTabs": true,
 		"indentWidth": 4

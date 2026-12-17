@@ -1,6 +1,7 @@
 ---
 date_watched: 2026-12-14
 title: Tron
+director: Steven Lisberger
 release_year: 1982
 rating: 3
 ---

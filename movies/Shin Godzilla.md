@@ -1,6 +1,7 @@
 ---
 date_watched: 2026-11-14
 title: Shin Godzilla
+director: Hideaki Anno and Shinji Higuchi
 release_year: 2016
 rating: 4
 ---

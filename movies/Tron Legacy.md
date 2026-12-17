@@ -1,6 +1,7 @@
 ---
 date_watched: 2026-12-14
 title: Tron Legacy
+director: Joseph Kosinski
 release_year: 2010
 rating: 3
 ---
