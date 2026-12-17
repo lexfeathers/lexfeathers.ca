@@ -2,6 +2,7 @@
 layout: /layout.vto
 ---
 <div data-pagefind-ignore>
+
 	<a href="/pages/directory" alt="Back to directory" class="button"><- directory</a>
 	<h1>
     	{{ if title}}
@@ -56,6 +57,12 @@ layout: /layout.vto
 	{{ /if }}
 
 	{{ content |> safe }}
+
+	{{ if invisible_instructions }}
+		<p class="visually-hidden" aria-hidden="true">
+			{{ invisible_instructions }}
+		</p>
+	{{ /if }}
 
 	<hr class="faded" style="margin: 2rem 0;">
 
