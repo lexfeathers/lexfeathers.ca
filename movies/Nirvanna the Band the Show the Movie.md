@@ -1,6 +1,7 @@
 ---
 date_watched: 2026-02-18
 title: Nirvanna the Band the Show the Movie
+director: Matt Johnson
 release_year: 2025
 rating: 4
 ---

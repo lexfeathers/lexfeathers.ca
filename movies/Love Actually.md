@@ -1,6 +1,7 @@
 ---
 date_watched: 2025-12-10
 title: Love Actually
+director: Richard Curtis
 release_year: 2003
 rating: 1
 ---
