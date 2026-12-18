@@ -12,7 +12,7 @@ draft: false
 	further.
 </p>
 
-<div class="grid-movies">
+<div id="grid-movies">
 	{{
 		for movie of search.pages(
 		  "type=movie",
@@ -21,25 +21,40 @@ draft: false
 	}}
 		<div class="card-movie">
 			<div class="title">
-				<h3>
-					{{ movie.title }}
-					{{ if movie.director }}
-						<p
-							class="movie-director subtitle faded text-small"
-							title="Director"
-						>
-							<i>{{ movie.director }}</i>
-						</p>
-					{{ /if }}
-				</h3>
-				<div class="loved-year">
-					{{ if movie.loved === true }}
-						<div class="icon icon-heart" title="I love this movie">
-						</div>
-					{{ /if }}
-					<span class="faded text-medium">{{
-						movie.release_year
-					}}</span>
+				<div class="title-image">
+					<img
+						src=""
+						alt="{{movie.title}}"
+						loading="lazy"
+						class="movie-poster"
+					>
+				</div>
+				<div class="title-text">
+					<h3>
+						<span class="movie-title">
+							{{ movie.title }}
+						</span>
+						{{ if movie.director }}
+							<p
+								class="movie-director subtitle faded text-small"
+								title="Director"
+							>
+								<i>{{ movie.director }}</i>
+							</p>
+						{{ /if }}
+					</h3>
+					<div class="loved-year">
+						{{ if movie.loved === true }}
+							<div
+								class="icon icon-heart"
+								title="I love this movie"
+							>
+							</div>
+						{{ /if }}
+						<span class="faded text-medium release-year">{{
+							movie.release_year
+						}}</span>
+					</div>
 				</div>
 			</div>
 			<div class="content">
@@ -73,8 +88,10 @@ draft: false
 	{{ /for }}
 </div>
 
+<script src="/assets/scripts/movie-posters.js"></script>
+
 <style>
-.grid-movies {
+#grid-movies {
 	.card-movie {
 		border: 1px solid var(--color-primary-faded);
 		border-radius: var(--radius);
@@ -83,29 +100,45 @@ draft: false
 
 		.title {
 			display: flex;
-			justify-content: space-between;
-			align-items: baseline;
+			align-items: center;
 			padding: 1rem;
 			background-color: var(--color-lighter-background);
 			margin: 0;
 			border-radius: var(--radius) var(--radius) 0 0;
 
-			h3 {
-				display: inline-block;
-				margin: 0 1rem 0 0;
+			.title-image {
+				width: 6rem;
+				margin-right: 1rem;
+				overflow: hidden;
+				border-radius: calc(var(--radius) / 2);
+
+				img {
+					width: 100%;
+				}
 			}
 
-			.movie-director {
-				margin: 0;
-			}
-
-			.loved-year {
+			.title-text {
 				display: flex;
-				align-items: center;
+				justify-content: space-between;
+				width: 100%;
 
-				.icon-heart {
-					width: 1.5rem;
-					height: 1.5rem;
+				h3 {
+					display: inline-block;
+					margin: 0 1rem 0 0;
+
+					.movie-director {
+						margin: 0;
+					}
+				}
+
+				.loved-year {
+					display: flex;
+					align-items: center;
+
+					.icon-heart {
+						width: 1.5rem;
+						height: 1.5rem;
+					}
 				}
 			}
 		}

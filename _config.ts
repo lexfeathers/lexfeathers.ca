@@ -55,7 +55,13 @@ site.add([".css"]);
 site.add("/assets/"); // Include assets in the build
 site.add("/uploads/"); // Include uploads in the build
 
-site.use(esbuild());
+site.use(
+	esbuild({
+		options: {
+			minify: false,
+		},
+	}),
+);
 site.use(
 	googleFonts({
 		fonts: "https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap",
@@ -157,18 +163,6 @@ site.use(
 			image: "=thumbnail", // The image of the item
 			authorName: "Lex Feathers",
 			authorUrl: "https://lexfeathers.ca/portfolio",
-		},
-	}),
-);
-site.use(
-	pagefind({
-		componentUI: {
-			cssFile: "/assets/search-styles.css",
-			jsFile: "/assets/search-scripts.js",
-		},
-		indexing: {
-			rootSelector: "#content",
-			verbose: false,
 		},
 	}),
 );

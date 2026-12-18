@@ -5,3 +5,5 @@ director: Tetsurō Araki
 release_year: 2006
 rating: 3
 ---
+
+Man, this show really hates women
